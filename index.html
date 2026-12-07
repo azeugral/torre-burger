@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Torre Burger — monte do seu jeito</title>
+<meta name="description" content="Monte seu hambúrguer camada por camada, veja a conta subir e retire em 12 minutos.">
+<meta name="theme-color" content="#0f3327">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=DM+Mono:wght@400;500&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/bun-bottom.webp">
+<link rel="preload" as="image" href="img/bun-top.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="tall" id="app">
+  <div class="to-grain" aria-hidden="true"></div>
+
+  <header class="to-head">
+    <a class="to-brand" href="#">Torre <i>Burger</i></a>
+    <nav class="to-nav" aria-label="Principal">
+      <a href="#">Cardápio</a><a href="#">Nossa chapa</a><a href="#">Visite</a><a href="#">Pedido</a>
+    </nav>
+    <a class="to-cta" href="#">Reservar mesa</a>
+  </header>
+
+  <section class="to-copy">
+    <p class="to-eyebrow"><span></span>Hamburgueria · aberto das 11 às 23</p>
+    <h1 class="to-title">Monte do<br><em>seu</em> jeito.</h1>
+    <p class="to-sub">Escolha as camadas na bandeja. A gente grelha, monta e deixa pronto em uns 12 minutos.</p>
+    <div class="to-last" aria-live="polite"><p id="last"><b>Como funciona</b>Toque numa camada lá embaixo para ela cair no lanche. Toque em qualquer coisa da pilha para tirar.</p></div>
+  </section>
+
+  <div class="to-stage" id="stage">
+    <div class="to-disc" aria-hidden="true"></div>
+    <div class="to-floor" aria-hidden="true"></div>
+    <div class="to-ruler" aria-hidden="true"><span id="rulerTxt">9,4 cm</span></div>
+    <div class="to-stack" id="stack"></div>
+    <img class="to-side to-side-fries" id="sideFries" src="img/fries.webp" alt="" aria-hidden="true">
+    <img class="to-side to-side-shake" id="sideShake" src="img/shake.webp" alt="" aria-hidden="true">
+  </div>
+
+  <aside class="to-bill" aria-label="Seu pedido">
+    <div class="to-bill-in">
+      <p class="to-bill-brand">Torre <i>Burger</i></p>
+      <p class="to-bill-meta">Pedido nº 042 · retirada</p>
+      <ul class="to-lines" id="lines"></ul>
+      <p class="to-stat"><span>Altura da pilha</span><b id="statH">9,4 cm</b></p>
+      <p class="to-total"><span>Total</span><b id="total">R$ 9,00</b></p>
+    </div>
+    <div class="to-actions">
+      <button class="to-go" id="goBtn" type="button" disabled>Coroar ↓</button>
+      <button class="to-over" id="overBtn" type="button">Recomeçar</button>
+    </div>
+  </aside>
+
+  <div class="to-tray">
+    <div class="to-tray-in" id="tray" role="group" aria-label="Camadas e acompanhamentos"></div>
+    <p class="to-note">Toque para adicionar · toque na pilha para tirar <a href="https://lrgz.com.br" target="_blank" rel="noopener">Site por L R G Z</a></p>
+  </div>
+
+  <div class="to-veil" id="veil">
+    <div class="to-card" role="dialog" aria-modal="true" aria-labelledby="cardTitle">
+      <p class="to-card-eye">Pedido nº 042</p>
+      <h2 id="cardTitle">Já está na <em>chapa.</em></h2>
+      <p id="cardTxt"></p>
+      <div class="to-card-row">
+        <button class="to-go" id="againBtn" type="button">Montar outro</button>
+        <button class="to-over" id="closeBtn" type="button">Fechar</button>
+      </div>
+    </div>
+  </div>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
