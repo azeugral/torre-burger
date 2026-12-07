@@ -2,23 +2,23 @@
   'use strict';
 
   // a = altura/largura da imagem; w = largura em W; d = quanto afunda na camada de baixo; r = onde fica o topo dela
-  const BUN = { name: 'Pão brioche', price: 9, img: 'img/bun-bottom.webp', a: .469, w: 1, r: .62 };
-  const LID = { img: 'img/bun-top.webp', a: .568, w: .99 };
+  const BUN = { name: 'Pão brioche', price: 9, img: 'img/bun-bottom.webp?v=2', a: .469, w: 1, r: .62 };
+  const LID = { img: 'img/bun-top.webp?v=2', a: .568, w: .99 };
   const ITEMS = [
-    { id: 'beef', name: 'Blend bovino', price: 18, img: 'img/beef.webp', a: .482, w: .98, d: 0.08, r: 0.48, desc: 'Acém e costela, prensado na chapa bem quente.' },
-    { id: 'chicken', name: 'Frango crocante', price: 16, img: 'img/chicken.webp', a: .413, w: 1.06, d: 0.08, r: 0.45, desc: 'Sobrecoxa marinada no leitelho, frita até estalar.' },
-    { id: 'cheese', name: 'Cheddar', price: 5, img: 'img/cheese.webp', a: .443, w: 1.08, d: 0.44, r: 0.6, desc: 'Maturado doze meses, derretido até escorrer pela borda.' },
-    { id: 'bacon', name: 'Bacon', price: 7, img: 'img/bacon.webp', a: .276, w: 1.02, d: 0.12, r: 0.44, desc: 'Fatias finas, defumadas na lenha e bem sequinhas.' },
-    { id: 'lettuce', name: 'Alface', price: 2, img: 'img/lettuce.webp', a: .346, w: 1.08, d: 0.2, r: 0.44, desc: 'Folha crespa, gelada direto do caixote.' },
-    { id: 'tomato', name: 'Tomate', price: 2, img: 'img/tomato.webp', a: .265, w: .96, d: 0.1, r: 0.41, desc: 'Rodelas grossas, salgadas na hora de entrar.' },
-    { id: 'onion', name: 'Cebola roxa', price: 2, img: 'img/onion.webp', a: .218, w: .9, d: 0.12, r: 0.37, desc: 'Anéis crus para dar mordida. Pede que a gente grelha.' },
-    { id: 'pickles', name: 'Picles', price: 3, img: 'img/pickles.webp', a: .182, w: .92, d: 0.1, r: 0.46, desc: 'Corte ondulado, curtido aqui nos fundos.' },
-    { id: 'egg', name: 'Ovo frito', price: 4, img: 'img/egg.webp', a: .419, w: 1, d: 0.05, r: 0.26, desc: 'Gema mole e borda rendada, bem crocante.' },
-    { id: 'sauce', name: 'Molho da casa', price: 3, img: 'img/sauce.webp', a: .311, w: 1.04, d: 0.55, r: 0.71, desc: 'Maionese, mostarda, picles e um toque de fumaça.' }
+    { id: 'beef', name: 'Blend bovino', price: 18, img: 'img/beef.webp?v=2', a: .482, w: .98, d: 0.08, r: 0.48, desc: 'Acém e costela, prensado na chapa bem quente.' },
+    { id: 'chicken', name: 'Frango crocante', price: 16, img: 'img/chicken.webp?v=2', a: .413, w: 1.06, d: 0.08, r: 0.45, desc: 'Sobrecoxa marinada no leitelho, frita até estalar.' },
+    { id: 'cheese', name: 'Cheddar', price: 5, img: 'img/cheese.webp?v=2', a: .443, w: 1.08, d: 0.44, r: 0.6, desc: 'Maturado doze meses, derretido até escorrer pela borda.' },
+    { id: 'bacon', name: 'Bacon', price: 7, img: 'img/bacon.webp?v=2', a: .276, w: 1.02, d: 0.12, r: 0.44, desc: 'Fatias finas, defumadas na lenha e bem sequinhas.' },
+    { id: 'lettuce', name: 'Alface', price: 2, img: 'img/lettuce.webp?v=2', a: .346, w: 1.08, d: 0.2, r: 0.44, desc: 'Folha crespa, gelada direto do caixote.' },
+    { id: 'tomato', name: 'Tomate', price: 2, img: 'img/tomato.webp?v=2', a: .265, w: .96, d: 0.1, r: 0.41, desc: 'Rodelas grossas, salgadas na hora de entrar.' },
+    { id: 'onion', name: 'Cebola roxa', price: 2, img: 'img/onion.webp?v=2', a: .218, w: .9, d: 0.12, r: 0.37, desc: 'Anéis crus para dar mordida. Pede que a gente grelha.' },
+    { id: 'pickles', name: 'Picles', price: 3, img: 'img/pickles.webp?v=2', a: .182, w: .92, d: 0.1, r: 0.46, desc: 'Corte ondulado, curtido aqui nos fundos.' },
+    { id: 'egg', name: 'Ovo frito', price: 4, img: 'img/egg.webp?v=2', a: .419, w: 1, d: 0.05, r: 0.26, desc: 'Gema mole e borda rendada, bem crocante.' },
+    { id: 'sauce', name: 'Molho da casa', price: 3, img: 'img/sauce.webp?v=2', a: .311, w: 1.04, d: 0.55, r: 0.71, desc: 'Maionese, mostarda, picles e um toque de fumaça.' }
   ];
   const SIDES = [
-    { id: 'fries', name: 'Fritas', price: 14, img: 'img/fries.webp', el: 'sideFries', desc: 'Corte rústico, sal grosso e páprica.' },
-    { id: 'shake', name: 'Milk-shake', price: 18, img: 'img/shake.webp', el: 'sideShake', desc: 'Baunilha de verdade, chantili e canudo de papel.' }
+    { id: 'fries', name: 'Fritas', price: 14, img: 'img/fries.webp?v=2', el: 'sideFries', desc: 'Corte rústico, sal grosso e páprica.' },
+    { id: 'shake', name: 'Milk-shake', price: 18, img: 'img/shake.webp?v=2', el: 'sideShake', desc: 'Baunilha de verdade, chantili e canudo de papel.' }
   ];
   const BY_ID = Object.fromEntries([...ITEMS, ...SIDES].map(i => [i.id, i]));
   const MAX_LAYERS = 14;
